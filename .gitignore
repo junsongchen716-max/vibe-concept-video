@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+renders/
+review/
+*.mp4
+*.flac
+*.mp3
+*.wav

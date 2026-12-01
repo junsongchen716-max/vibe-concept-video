@@ -1,0 +1,4 @@
+interface:
+  display_name: "一词知识短片"
+  short_description: "输入一个概念，按专家讲解与动画导演思路，制作深色无旁白知识短片"
+  default_prompt: "使用 $vibe-concept-video，把“旁观者效应”制作成一条画面丰富、配乐连续的无旁白知识短片。"

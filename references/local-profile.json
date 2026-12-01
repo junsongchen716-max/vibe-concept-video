@@ -1,0 +1,10 @@
+{
+  "python": "python",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "browser_channel": "chrome",
+  "music": "",
+  "music_label": "使用者自行提供并确认授权的本地配乐，不随仓库分发",
+  "output_root": ".",
+  "approved_batches": []
+}
